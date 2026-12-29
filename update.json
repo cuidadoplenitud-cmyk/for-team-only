@@ -1,6 +1,6 @@
 {
-  "version": "2.5.4",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=1dsdw4NSgb26HFFsc7gFWRE5h5cOsWFke&export=download&confirm=t",
-  "notes": "SHORTCUT STUDIO CapCut-style layout, smooth preview, caption preview fix, media + add to timeline, playhead click seek, 15 permanent styles, 316 free voices with MP3 download.",
-  "releasedAt": "2026-12-25"
+  "version": "2.5.5",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=1zFDza2S9NDJqaSyeqdkeq6UVPemF2_Qk&export=download&confirm=t",
+  "notes": "Fix: large/long audio transcription (2-4 hours, compress + chunks, no Groq 413), Gemini style analysis model fix, Dashboard update notification banner.",
+  "releasedAt": "2026-12-29"
 }
