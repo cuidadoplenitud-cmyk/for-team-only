@@ -1,6 +1,6 @@
 {
-  "version": "2.5.7",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=1DL0kgLCaWlGs74p_3ZxUUy1KN89uTxhH&export=download&confirm=t",
-  "notes": "Image prompt fix: every scene prompt now comes from that exact spoken line (action, object, place), every scene gets a different camera shot, duplicate-looking prompts are restaged automatically, and style+character recipes are locked verbatim in every prompt with a FORBIDDEN list (e.g. STOICISM = marble statue only, no living human; stickman = no realistic human). Style analysis (From YouTube) now extracts exact anatomy/proportions, hex colours, line weight, palette, lighting and DON'T list. NOTE: if you are on v2.5.4/v2.5.5, the old updater was broken - this once download the ZIP manually and Extract All over the old folder; keys/projects/activation stay safe. Includes v2.5.6 updater fix and v2.5.5 large/long audio + Gemini fixes.",
+  "version": "2.5.8",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=14bkc_1ai6NKpa2NVVl43zeRbTqGgi7uC&export=download&confirm=t",
+  "notes": "Style recipe/prompt fixes: BlackBoard Style now always writes a few large handwritten chalk key words from the spoken line on the blackboard (one circled, chalk arrow, voiceover language, no printed fonts); 2D Stickmen Psychology character always wears grey hoodie with hood up + black sunglasses; Depth Theory giant pale deep-sea creature dominates the frame with the tiny diver dwarfed beside it; Monkey Style plain pale cream-yellow empty background with only the props the line needs; Decode Style dark navy void with glowing brain and minimal light lines, no photorealistic scenery. NOTE: if you are on v2.5.4/v2.5.5, the old updater was broken - this once download the ZIP manually and Extract All over the old folder; keys/projects/activation stay safe. Includes v2.5.7 image prompt fix, v2.5.6 updater fix and v2.5.5 large/long audio + Gemini fixes.",
   "releasedAt": "2026-12-30"
 }
