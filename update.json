@@ -1,6 +1,6 @@
 {
-  "version": "2.5.5",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=1zFDza2S9NDJqaSyeqdkeq6UVPemF2_Qk&export=download&confirm=t",
-  "notes": "Fix: large/long audio transcription (2-4 hours, compress + chunks, no Groq 413), Gemini style analysis model fix, Dashboard update notification banner.",
-  "releasedAt": "2026-12-29"
+  "version": "2.5.6",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=1hbFMppt3hw9KsmAiwENH13MNtuqVn1Cs&export=download&confirm=t",
+  "notes": "Update fix: in-app update now applies correctly with visible progress window and success/failure message. NOTE: if you are on v2.5.4/v2.5.5, the old updater was broken - this once download the ZIP manually and extract it over the old folder; keys/projects/activation stay safe. Includes v2.5.5 large/long audio + Gemini fixes.",
+  "releasedAt": "2026-12-30"
 }
