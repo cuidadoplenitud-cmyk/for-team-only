@@ -1,6 +1,6 @@
 {
-  "version": "2.5.10",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=18efIgTASqegDau7yHmQo0KAiYbPSHDxk&export=download&confirm=t",
-  "notes": "Updater fix: agar update download adhoora ho jaye ('app.asar missing/small' error) to app ab khud 3 baar retry karega, aur update ZIP ab chhota slim hai (sirf badli hui files) taaki jaldi aur pakka download ho. Settings -> Update Now dobara dabao. Includes v2.5.9 transcription speed + Groq extra keys, v2.5.8 style fixes. NOTE: v2.5.4/v2.5.5 par ho to ek baar ZIP haath se Extract All karo; keys/projects/activation safe rahenge.",
+  "version": "2.5.11",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=1uBEq2xEu6VE_qJS1eqc6rL_sxoSmzIbY&export=download&confirm=t",
+  "notes": "Local Whisper: transcript ab aapke apne PC par banta hai (Whisper base model app ke saath) \u2014 na key, na Groq limit ka 44-minute wait, offline bhi chalega, audio kitni bhi lambi ho. Pehli baar local model ek baar download hoga (lagbhag 57MB, progress dikhega), phir hamesha PC par rahega. Auto mode: Local pehle, phir Groq, Groq limit hit ho to bache hisse Gemini keys se pure. Settings > Studio Defaults me Transcription Engine badal sakte ho. NOTE: v2.5.4/v2.5.5 par ho to ek baar full ZIP haath se Extract All karo; keys/projects/activation safe rahenge.",
   "releasedAt": "2026-12-31"
 }
