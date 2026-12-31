@@ -1,6 +1,6 @@
 {
-  "version": "2.5.9",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=1ps9Nkb3aU_rjVXu8I3j2p_NEQPp6BBDH&export=download&confirm=t",
-  "notes": "Transcription speed + Groq limit fix: long audio is split into 10-minute light Opus parts and transcribed IN PARALLEL (8 parts at a time on one key, more with extra keys) - a 2-hour file is 12 parts in about two rounds instead of 12 sequential waits. New Settings card 'Groq - Extra Keys': add 1-2 more free Groq keys and the app switches keys on its own when one hits its free limit (audio minutes per hour). If every key is at its limit, the app shows a countdown for when it opens and saves completed parts - Resume sends only the remaining parts, never the whole file again. NOTE: if you are on v2.5.4/v2.5.5, the old updater was broken - this once download the ZIP manually and Extract All over the old folder; keys/projects/activation stay safe. Includes v2.5.8 style fixes, v2.5.7 image prompt fix, v2.5.6 updater fix and v2.5.5 large/long audio + Gemini fixes.",
+  "version": "2.5.10",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=18efIgTASqegDau7yHmQo0KAiYbPSHDxk&export=download&confirm=t",
+  "notes": "Updater fix: agar update download adhoora ho jaye ('app.asar missing/small' error) to app ab khud 3 baar retry karega, aur update ZIP ab chhota slim hai (sirf badli hui files) taaki jaldi aur pakka download ho. Settings -> Update Now dobara dabao. Includes v2.5.9 transcription speed + Groq extra keys, v2.5.8 style fixes. NOTE: v2.5.4/v2.5.5 par ho to ek baar ZIP haath se Extract All karo; keys/projects/activation safe rahenge.",
   "releasedAt": "2026-12-31"
 }
