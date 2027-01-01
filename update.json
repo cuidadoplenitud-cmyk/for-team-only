@@ -1,8 +1,8 @@
 {
-  "version": "2.5.13",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=16E_81hduV6c_QstH4hclIssPrceu_zFw&export=download&confirm=t",
-  "fullZipUrl": "https://drive.google.com/file/d/1qPikAPfVBiiJqp6TfSOvumTa99wacTGJ/view?usp=drivesdk",
-  "zipSize": 105763980,
-  "notes": "Update ZIP Windows-native dobara banaya gaya hai taaki purane version (v2.5.10) ka updater use bina atke khol sake — download ke baad dobara download wala loop khatm. Bas Update Now dabao, kaali window band mat karo, app naya version kholega. Keys/projects/activation safe rahenge. Local Whisper transcript PC par hi banta hai, na key na limit.",
+  "version": "2.5.14",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=183RO1hQXjG2QRX99IWdZBlSgg4zpgO0V&export=download&confirm=t",
+  "fullZipUrl": "https://drive.google.com/file/d/1Rq3-xI06zMD-erpr4fY6tL4XuFp033-r/view?usp=drivesdk",
+  "zipSize": 105765753,
+  "notes": "Update extract loop asal fix: update ZIP me ab sirf 3 files hain — exe, README, aur sabse aakhir me app.asar; app.asar ke baad koi .exe/.dll file nahi jis par extractor atke aur locked app.asar wala error aaye. Bas Update Now dabao, kaali window band mat karo, app band hokar naya version kholega. Keys/projects/activation safe rahenge. Local Whisper transcript PC par hi banta hai, na key na limit.",
   "releasedAt": "2027-01-01"
 }
