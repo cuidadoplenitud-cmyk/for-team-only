@@ -1,8 +1,8 @@
 {
-  "version": "2.5.12",
-  "zipUrl": "https://drive.usercontent.google.com/download?id=14DMHZxALELYldeuAig6wbVIQfBIgkn8I&export=download&confirm=t",
-  "fullZipUrl": "https://drive.google.com/file/d/1akFWla5WiOtNibeXNKQON2akLos5Q07z/view?usp=drivesdk",
-  "zipSize": 105770149,
-  "notes": "Update loop permanent fix: update ek baar download hokar save rehta hai, dobara download nahi hota; kaali window update lagakar verify karke naya version kholti hai. Purane version par ho to bhi Update Now dabao. Agar naya version phir bhi na khule to ek baar full ZIP Extract All kar lo, keys/projects/activation safe rahenge. Local Whisper transcript PC par hi banta hai, na key na limit.",
+  "version": "2.5.13",
+  "zipUrl": "https://drive.usercontent.google.com/download?id=16E_81hduV6c_QstH4hclIssPrceu_zFw&export=download&confirm=t",
+  "fullZipUrl": "https://drive.google.com/file/d/1qPikAPfVBiiJqp6TfSOvumTa99wacTGJ/view?usp=drivesdk",
+  "zipSize": 105763980,
+  "notes": "Update ZIP Windows-native dobara banaya gaya hai taaki purane version (v2.5.10) ka updater use bina atke khol sake — download ke baad dobara download wala loop khatm. Bas Update Now dabao, kaali window band mat karo, app naya version kholega. Keys/projects/activation safe rahenge. Local Whisper transcript PC par hi banta hai, na key na limit.",
   "releasedAt": "2027-01-01"
 }
